@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>BearAlertTopicAssignmentTrigger</members>
+		<name>ApexTrigger</name>
+	</types>
+	<types>
+		<members>standard__LightningSales</members>
+		<name>CustomApplication</name>
+	</types>
+	<types>
+		<members>Notification__e</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>notificationConsole</members>
+		<name>LightningComponentBundle</name>
+	</types>
+
+	<types>
+		<members>BatchErrorEventHelper</members>
+		<members>BatchErrorEventTriggerTest</members>
+		<members>PilotRatingBatch</members>
+		<name>ApexClass</name>
+	</types>
+	<types>
+		<members>BatchErrorEventTrigger</members>
+		<name>ApexTrigger</name>
+	</types>
+	<types>
+		<members>Asset_Delivery__e</members>
+		<members>Asset_Disconnection__e</members>
+		<members>Mission_Allocation__e</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>Disconnect_Assets</members>
+		<members>Submit_Mission</members>
+		<name>Flow</name>
+	</types>
+	<types>
+		<members>assetDelivery</members>
+		<members>disconnectionNotice</members>
+		<name>LightningComponentBundle</name>
+	</types>
+	
+	<version>64.0</version>
+</Package>

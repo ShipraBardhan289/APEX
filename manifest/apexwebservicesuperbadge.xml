@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+   
+	<types>
+    	<members>Product_Geo_Mapping.AMER_Fixed_Wing</members>
+		<members>Product_Geo_Mapping.AMER_HALE</members>
+		<members>Product_Geo_Mapping.AMER_MALE</members>
+		<members>Product_Geo_Mapping.AMER_Multi_Rotor</members>
+		<members>Product_Geo_Mapping.AMER_Single_Rotor</members>
+		<members>Product_Geo_Mapping.APAC_Fixed_Wing</members>
+		<members>Product_Geo_Mapping.APAC_MALE</members>
+		<members>Product_Geo_Mapping.APAC_Multi_Rotor</members>
+		<members>Product_Geo_Mapping.APAC_Single_Rotor</members>
+		<members>Product_Geo_Mapping.EU_Fixed_Wing</members>
+		<members>Product_Geo_Mapping.EU_Fixed_Wing_Regulated</members>
+		<members>Product_Geo_Mapping.EU_Multi_Rotor</members>
+		<members>Product_Geo_Mapping.EU_Single_Rotor</members>
+		<members>Product_Geo_Mapping.EU_Single_Rotor_Recommended</members>
+		<name>CustomMetadata</name>
+	</types>
+	
+	<types>
+		<members>Asset</members>
+		<members>Asset_Delivery__e</members>
+		<members>Asset_Disconnection__e</members>
+		<members>Claim__c</members>
+		<members>Contact</members>
+        <members>Product2</members>
+		<members>Contact_Certification__c</members>
+        <members>Certification__c</members>
+		<members>Insurance__c</members>
+		<members>Mission__c</members>
+        <members>Mission_Allocation__e</members>
+		<members>Product_Geo_Mapping__mdt</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>AssetService</members>
+		<members>AssetServiceTest</members>
+		<members>CredentialVerificationService</members>
+		<members>CredentialVerificationServiceTest</members>
+		<members>DisconnectRelatedAssets</members>
+		<members>PilotRatingBatch</members>
+		<members>ProductZoningService</members>
+		<members>ProductZoningServiceTest</members>
+		<name>ApexClass</name>
+	</types>
+  
+	<types>
+		<members>Disconnect_Assets</members>
+        <members>Submit_Mission</members>
+		<name>Flow</name>
+	</types>
+	
+	<version>64.0</version>
+</Package>
+
